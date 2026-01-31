@@ -1,1 +1,1 @@
-## Lookiy - AI Fashion Recommendation System
+## Lookify - AI Fashion Recommendation System
